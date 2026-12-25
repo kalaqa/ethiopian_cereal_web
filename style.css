@@ -1,0 +1,73 @@
+h1{
+    color: black;
+    font-size: 2.5em;
+    text-align: center;
+}
+.form-heading{
+    text-align: 0;
+    font-size: italic;
+    color:#777;
+}
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-family: Arial, serif;
+}
+.submit-btn{
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #bf4509;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    border-width: 25px, 25px, 25px, 25px;
+    background-color: #8B4513;
+}
+input{
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+a{
+display: inline-block;
+padding: 12px 24px;
+background-color: #E8692A;
+color: white;
+text-decoration: none;
+border-radius: 8px;
+cursor: pointer;
+
+}
+.name{
+    color: #E8692A;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+.price{
+    color: #a23702;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+.email-link{
+    color: normal;
+    text-decoration: none;
+}
+:root {
+     --brand: #E8692A; --dark: #14213D;--radius: 12px;
+
+     }
+     .nav {
+        text-align: center;
+position: sticky; top: 0; z-index: 10;
+gap: 16px;
+color: white;
+display: flex; align-items: center;
+justify-content: space-between;
+padding: 16px 24px;
+background-color: var(--dark);
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.nav ul { display: flex; gap: 4px;
+list-style: none; margin: 0; padding: 0; }
+.nav a { color: white; text-decoration: none; }
+.nav .logo { color: var(--brand); font-weight: 700; }

@@ -8,26 +8,29 @@
     </head>
     <body>
         <header>
+            <link rel="stylesheet" href="style.css">
             <h1>Ethiopian Cereal crops: Types, Uses, Products</h1>
-            <p>Welcome to our website dedicated to Ethiopian cereal crops!</p>
+            <p class = "nav">Welcome to our website dedicated to Ethiopian cereal crops!</p>
         </header>
-        <nav>
-        <a href="Home.html" target="_blank">Home</a>
-        <a href="Product.html">Product</a>
-        <a href="Book.html">Book</a>
-        <a href="Contact.html">Contact</a> 
+        <nav class="nav">
+            <ul>    
+        <li><a href="Home.html" target="_blank">Home</a></li>
+        <li><a href="Product.html">Product</a></li>
+        <li><a href="Book.html">Book</a></li>
+        <li><a href="Contact.html">Contact</a></li> 
+        </ul>
         </nav>
-       <h1>
+       <h2 class="form-heading">Login
         
         Form 
 
-       </h1> 
+       </h2> 
        <form>
-        <label for="User name">username</label>
+        <label for="User name">username:</label>
         <input type="text" id="usename" placeholder="Enter your username" required><br><br>
-        <label for="password">password</label>
+        <label for="Password">password:</label>
         <input type="password" id="password" placeholder="Enter your password" required><br><br>
-        <input type="submit" value="submit">
+        <input class="submit-btn" type="Submit" value="submit">
 
        </form>
 
@@ -78,11 +81,11 @@
     <section>
         <h2>Popular Ethiopian Cereals</h2>
         <ul>
-            <li><strong>Teff:</strong> Used to prepare injera.</li>
-            <li><strong>Maize:</strong> Eaten boiled, roasted or ground.</li>
-            <li><strong>Wheat:</strong> Used to make bread and pasta.</li>
-            <li><strong>Barley:</strong> Used in porridge and other foods.</li>
-            <li><strong>Sorghum:</strong> Used to prepare traditional foods.</li>
+            <li><strong><span class="name">Teff:</span></strong> Used to prepare injera.</li>
+            <li><strong><span class="name">Maize:</span></strong> Eaten boiled, roasted or ground.</li>
+            <li><strong><span class="name">Wheat:</span></strong> Used to make bread and pasta.</li>
+            <li><strong><span class="name">Barley:</span></strong> Used in porridge and other foods.</li>
+            <li><strong><span class="name">Sorghum:</span></strong> Used to prepare traditional foods.</li>
         </ul>
     </section>
 

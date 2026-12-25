@@ -9,14 +9,17 @@
     <body>
 
         <header>
+            <link rel="stylesheet" href="style.css">
              <h1>Book or Request Cereal Products</h1>
-    <p>Request your favourite Ethiopian cereal products.</p>
+    <p class="nav">Request your favourite Ethiopian cereal products.</p>
         </header>
-        <nav>
-        <a href="Home.html" target="_blank">Home</a>
-        <a href="Product.html">Product</a>
-        <a href="Book.html">Book</a>
-        <a href="Contact.html">Contact</a> 
+        <nav class="nav">
+            <ul>
+                <li><a href="Home.html" target="_blank">Home</a></li>
+                <li><a href="Product.html">Product</a></li>
+                <li><a href="Book.html">Book</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
         </nav>
     </body>
     <body>
@@ -24,12 +27,12 @@
 
          <p>
         Old price of Teff:
-        <del>1000 Birr</del>
+        <del><span class="price">1000 Birr</span></del>
     </p>
 
     <p>
         New price of Teff:
-        <ins>1200 Birr</ins>
+        <ins><span class="price">1200 Birr</span></ins>
     </p>
     
         <form>
@@ -59,7 +62,7 @@
                        name="Quantity" min="1" required><br><br>
             <label for="message">Message:</label><br>
             <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
-            <input type="submit" value="Submit"><br><br><br>
+            <input class="submit-btn" type="submit" value="Submit"><br><br><br>
         </form>
 <p>Note: Please ensure that the information provided is accurate and complete. We will contact you to confirm your order and provide further details.</p>
          <img src="pexels-beatriz-silva-2165073559-40576120.jpg"
